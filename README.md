@@ -66,8 +66,17 @@ The preparation of TrackOcc-Waymo is the same as [TrackOcc](https://github.com/T
 Download pretrained backbone from [TrackOcc](https://github.com/Tsinghua-MARS-Lab/TrackOcc) and move it to ```pretrain/xxx.pth``` before you start training. Remember that you need to modify some params of the config file.
 
 ```sh
-./dist_train.sh configs/FoSOcc/fosocc_r50_704x256_3inst_3f_8gpu.py 2
+./dist_train.sh configs/FoSOcc/fosocc_r50_704x256_3inst_3f_8gpu.py 4
 ```
+
+## Testing
+We also provide our [weights](https://huggingface.co/YouthZestLin/OccTrack360/tree/main) for quick test. 
+
+### Test on TrackOcc-Waymo
+```
+./dist_test.sh configs/FoSOcc/fosocc_r50_704x256_3inst_3f_8gpu.py pretrain/FoSOcc_perspective_ema.pth 4
+```
+
 
 ## 🙏 Acknowledgement
 This project is not possible without multiple great open-sourced code bases and papers. We list some notable examples below.
