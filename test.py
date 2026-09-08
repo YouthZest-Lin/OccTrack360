@@ -221,8 +221,8 @@ def main():
 
     #YzL
     
-    dataset.flag = dataset.flag[:80] # need to be fixed
-    dataset.data_infos = dataset.data_infos[:80]
+    #dataset.flag = dataset.flag[:80] # need to be fixed
+    #dataset.data_infos = dataset.data_infos[:80]
     
     
     data_loader = build_iter_dataloader(dataset, **test_loader_cfg)
